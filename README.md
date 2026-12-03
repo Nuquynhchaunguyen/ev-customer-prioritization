@@ -32,9 +32,9 @@ actual sales, cost savings, or return on investment.
   The report follows the ten required sections and includes the complete
   data-to-action pipeline. [API and Docker](docs/Final/api_docker.md) and
   [input monitoring](docs/Final/monitoring.md) include reproducible checks.
-  [Final handoff checklist](docs/Final/submission_checklist.md) distinguishes
-  prepared local materials from publication, independent peer replication,
-  and the separately submitted signed validation form.
+  [Final handoff checklist](docs/Final/submission_checklist.md) records publication
+  and public access, and identifies the remaining owner review, independent peer
+  replication, signed validation form, course submission, and presentation steps.
 - **P1:** [Combined proposal PDF](docs/P1/EV_Customer_Prioritization_P1.pdf).
   Pages 1-2: topic examples and one-page infographic; page 3: project proposal;
   page 4: dataset and initial exploration; page 5: baseline, feasibility, and next steps;

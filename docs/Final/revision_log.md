@@ -44,14 +44,14 @@ The new software paths extend delivery and monitoring of the evaluated saved mod
 
 The P2 base suite was rerun locally on November 23, 2026 and all 53 existing tests passed. The expanded suite passed all 74 tests, and the local HTTP and both container checks passed. The root README and `docs/Final/evidence/` record the actual run results. Test durations vary by machine.
 
-The final package is being prepared locally at the project owner's request. Publication, instructor submission, independent peer replication, and peer signatures must be confirmed separately. Automated checks do not stand in for an independent peer run. Native Windows execution must be reported only if actually performed; dependency resolution or Linux container execution is not that evidence.
+**Publication update — December 3, 2026:** The project is published in the [public GitHub repository](https://github.com/Nuquynhchaunguyen/ev-customer-prioritization), and access without signing in has been verified. Instructor submission, independent peer replication, and the new Final signatures remain to be confirmed. Automated checks do not stand in for an independent peer run. Native Windows execution must be reported only if actually performed; dependency resolution or Linux container execution is not that evidence.
 
 The November 24 final audit reran EDA, modeling, artifact loading and the full suite in an isolated copy. All evaluation tables and demo scores matched exactly; **74 tests passed in 3.212 seconds**, ending with **OK**. Local HTTP, a new cached Linux ARM64 container build/run and monitoring checks also passed. The independent requirements review found no missing major local deliverable. It clarified the source-population caption and fresh diagnostic provenance, simplified stakeholder wording and cost arithmetic, and improved chart-label spacing. These were audit improvements, not additional instructor correction requests. See `docs/Final/final_review.md` and `docs/Final/evidence/final_audit_2026-11-24.json` for current scope and limitations.
 
 ## Final review actions
 
 - Review the final paper, presentation, README and actual run evidence.
-- Publish the reviewed project when the owner is ready, then confirm instructor and peer access to the repository link.
+- Push any final local corrections before the peer clones or pulls the submitted repository version; publication and public access were verified on December 3, 2026.
 - Ask a peer to clone or pull that exact reviewed version and follow the README without assistance.
 - Fix replication errors and obtain the newly completed Final Assignment Validation form and signatures.
 - Submit the final deliverables, accessible link and validation form through the required course channel.

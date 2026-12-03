@@ -5,7 +5,7 @@
 **Feedback review:** November 24, 2026  
 **Full verification:** November 24, 2026 — [requirement review and evidence](final_review.md)
 
-The final package is prepared locally for owner review. This checklist distinguishes the deliverables to inspect from external handoff steps that remain to be completed. It is not a certification of peer replication or grading.
+**Publication status — December 3, 2026:** The project is published in the [public GitHub repository](https://github.com/Nuquynhchaunguyen/ev-customer-prioritization). Access without signing in has been verified. Push any final local corrections before the peer clones or pulls the submission version. This checklist records publication and the owner/peer handoff steps still to be confirmed; it is not a certification of peer replication or grading.
 
 ## Deliverables to inspect
 
@@ -30,8 +30,8 @@ The final package is prepared locally for owner review. This checklist distingui
 ## Owner and peer handoff
 
 - [ ] Owner has reviewed the final PDF, HTML, PowerPoint and README.
-- [ ] Reviewed project version has been published when the owner authorizes it.
-- [ ] Repository link is accessible to the professor and peer.
+- [x] Project version published to the public GitHub repository; publication verified December 3, 2026.
+- [x] Public repository link verified without signing in on December 3, 2026.
 - [ ] Peer has independently cloned or pulled that exact version and followed the README without help.
 - [ ] Peer has recorded actual output reproduction, including any platform-specific issue.
 - [ ] Replication errors have been corrected and relevant checks rerun.

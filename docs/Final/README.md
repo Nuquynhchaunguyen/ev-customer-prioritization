@@ -26,5 +26,10 @@ and ran in Linux ARM64 and emulated Linux AMD64 containers, with 21 extension
 tests passing in each. Windows x64 Python 3.13 prebuilt-package compatibility
 was checked separately. The evidence files state exactly what was run.
 
-Owner review, publishing the reviewed version, independent peer reproduction,
-the signed validation form, and the live presentation are final handoff steps.
+**Publication status — December 3, 2026:** The project is published in the
+[public GitHub repository](https://github.com/Nuquynhchaunguyen/ev-customer-prioritization). Access without
+signing in has been verified. Push any final local corrections before the peer
+clones or pulls the submission version.
+
+Owner review, independent peer reproduction, the newly signed Final validation
+form, course submission, and the live presentation remain to be confirmed.

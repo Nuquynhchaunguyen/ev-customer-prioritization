@@ -3,7 +3,9 @@
 **Reviewed:** November 24, 2026  
 **Scope:** The local project package checked against the supplied Final Project assignment, including all three optional extensions.
 
-The local report, analysis, saved artifact, stakeholder presentation and extensions have been checked. Publication, independent classmate reproduction, the newly signed Final form and the actual presentation remain separate submission steps. This review records evidence, not a predicted grade.
+The local report, analysis, saved artifact, stakeholder presentation and extensions have been checked. This review records the November 24 technical evidence, not a predicted grade.
+
+**Publication update — December 3, 2026:** The project is published in the [public GitHub repository](https://github.com/Nuquynhchaunguyen/ev-customer-prioritization), and access without signing in has been verified. Owner review, independent classmate reproduction, the newly signed Final form, course submission and the actual presentation remain to be confirmed. Push any final local corrections before the peer clones or pulls the submission version.
 
 ## Required final work
 
@@ -43,7 +45,7 @@ Detailed measurements, tested source hashes and platform limits are in [the Nove
 ## Before submission
 
 1. Review the final PDF, HTML, slides and README, and rehearse the product demonstration.
-2. Publish the exact reviewed version when the owner authorizes publication, then verify access for the instructor and classmate.
+2. Ensure the submitted repository version includes all final local corrections before independent peer reproduction; publication and public access were verified on December 3, 2026.
 3. Have a classmate independently clone or pull that version and follow the README without assistance. Record real outputs and any platform issues; correct failures before signing.
 4. Complete and sign a new Final Assignment Validation form. Submit it separately with the repository link and required deliverables. Prior P1/P2 forms do not replace it.
 

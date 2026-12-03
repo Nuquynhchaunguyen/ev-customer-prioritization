@@ -15,18 +15,18 @@ once the environment is active.
 ```bash
 python -m pip install --only-binary=:all: -r requirements-service.txt
 python -m pip check
-python -m uvicorn ev_project.api:app --host 127.0.0.1 --port 8000 --no-access-log
+python -m uvicorn ev_project.api:app --host 127.0.0.1 --port 8002 --no-access-log
 ```
 
-Keep that terminal running. Open <http://127.0.0.1:8000/docs> to see the request
-schema and try requests. <http://127.0.0.1:8000/schema> lists columns and accepted
-categories. <http://127.0.0.1:8000/health> reports readiness and model digest.
+Keep that terminal running. Open <http://127.0.0.1:8002/docs> to see the request
+schema and try requests. <http://127.0.0.1:8002/schema> lists columns and accepted
+categories. <http://127.0.0.1:8002/health> reports readiness and model digest.
 
 In a second terminal, open the same project folder, activate the same environment,
 and run the portable HTTP demonstration.
 
 ```bash
-python -m ev_project.check_api
+python -m ev_project.check_api --url http://127.0.0.1:8002
 ```
 
 Expected messages are **API verified: ranked 500 profiles and shortlisted 50.**,
