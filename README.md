@@ -476,9 +476,13 @@ See [API details](docs/Final/api_docker.md).
 
 ### 10. Run the service with Docker
 
-Install and open [Docker Desktop](https://docs.docker.com/desktop/), then wait
-for its engine to run. Windows uses **Linux containers** with the **WSL 2**
-backend. In **Terminal B (the new terminal from step 9)**, confirm the engine is available.
+**If Docker Desktop is already installed, make sure the application is open.**
+Otherwise, [install Docker Desktop](https://docs.docker.com/desktop/) and open it.
+Wait until it shows **Engine running**, and keep Docker Desktop running throughout
+this section.
+
+Windows uses **Linux containers** with the **WSL 2** backend.
+In **Terminal B (the new terminal from step 9)**, confirm the engine is available.
 
 ```bash
 docker version
