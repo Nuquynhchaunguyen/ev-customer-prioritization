@@ -616,5 +616,6 @@ The [local verification records](docs/Final/evidence/) record the tested platfor
 dependency versions, artifact identity, API parity, container results, and invalid
 request checks. Windows x64 Python 3.13 package availability is checked separately
 from native Windows execution. Commands use Python modules and single-line Docker
-instructions to work across the documented terminals. A native Windows peer run
-and the signed validation form remain part of the final handoff.
+instructions to work across the documented terminals. Independent peer reproduction
+on macOS or Windows and the signed Final validation form remain part of the final
+handoff.

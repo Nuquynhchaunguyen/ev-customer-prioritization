@@ -53,11 +53,11 @@ Follow the root README's API instructions in one terminal. In a second
 activated terminal run the portable HTTP check.
 
 ```bash
-python -m ev_project.check_api
+python -m ev_project.check_api --url http://127.0.0.1:8002
 ```
 
 Expect **API verified: ranked 500 profiles and shortlisted 50.** and
-**Invalid inputs return HTTP 422. OK**. Open **http://127.0.0.1:8000/docs**
+**Invalid inputs return HTTP 422. OK**. Open **http://127.0.0.1:8002/docs**
 to inspect the request schema and response. The HTTP check compares all
 scores and ranks with the saved pipeline and exercises invalid inputs.
 
